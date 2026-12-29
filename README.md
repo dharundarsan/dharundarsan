@@ -1,94 +1,51 @@
-<h1 align="center">hey there 👋</h1>
+A programmer at a window overlooking the city at dusk
+Hi, I’m Dharun Darsan.
+I’m a software developer working on web and mobile apps. I spend most of my time in TypeScript and C#, usually somewhere between a React Native screen and the API behind it.
 
-###
+I like following a button click all the way down to the database. In DevOrbit, the most interesting button turned out to be Sign in. What should happen to a week’s worth of practice saved in a guest session?
 
-<img align="right" height="155" src="https://codilime.com/static/96e9852f7b3f96ada8f25b8dd43f88b8/header-learning-go.png"  />
-
-###
-
-<div align="center">
-  <a href="www.linkedin.com/in/dharun-darsan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.hackerrank.com/profile/dharundarsan" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=2EC866&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="hackerrank logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/dharun-darsan?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="mailto:dharundarsan@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=dharundarsan.dharundarsan&"  />
-</div>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm DharunDarsan <br><br>- 🔭 I’m pre final year student<br>- 📚 I'm currently learning React Native<br>- ⚡ In my free time I play badminton</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dharundarsan&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="189" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dharundarsan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=darcula&hide_border=false&order=2" height="190" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=dharundarsan&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="200" alt="streak graph"  />
-</div>
-
-###
-
- # <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-![snake animation](https://github.com/<seu user name>/<seu user name>/blob/output/github-contribution-grid-snake2.svg)
-            
-
-###
+Email me &nbsp; / &nbsp; LinkedIn &nbsp; / &nbsp; HackerRank
+Things I’ve built
+<table>
+<tr>
+<td align="center" valign="top" width="48"><img src="./art/orbit.png" width="38" alt=""></td>
+<td>
+<strong><a href="https://github.com/dharundarsan/DevOrbit">DevOrbit</a></strong> &nbsp;·&nbsp; A place to plan what to learn, solve problems and revisit old solutions.
+<br><sub>React &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; MongoDB</sub>
+<br><br>
+<details>
+<summary><strong>Where does the guest’s work go?</strong></summary>
+<p>It stays in the browser. After signing in, you can review your notes, attempts and saved solutions before copying them into your account. The original stays on the device, so you can still pick up where you left off in guest mode.</p>
+<a href="https://github.com/dharundarsan/DevOrbit#run-locally">Try guest mode locally →</a>
+</details>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="./art/hub.png" width="38" alt=""></td>
+<td>
+<strong><a href="https://github.com/dharundarsan/B2B_Projects">CommunityHub</a></strong> &nbsp;·&nbsp; An apartment app where residents can book facilities, run a shop or help manage their building.
+<br><sub>React Native &nbsp; / &nbsp; ASP.NET Core &nbsp; / &nbsp; MySQL</sub>
+<br><br>
+<details>
+<summary><strong>What if a signup only half succeeds?</strong></summary>
+<p>Supabase creates a login first. Then the API saves the resident’s building permissions in MySQL. A database rollback can’t undo that first step, so if the write fails, the API asks Supabase to delete the login. If that fails too, it flags the account for cleanup.</p>
+<a href="https://github.com/dharundarsan/B2B_Projects/blob/main/docs/COMMUNITYHUB-REVAMP.md#people-and-access">Read the account flow →</a>
+</details>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="./art/toast.png" width="38" alt=""></td>
+<td>
+<strong><a href="https://github.com/dharundarsan/react-native-toast-master">Toast Master</a></strong> &nbsp;·&nbsp; A small React Native component for messages that slide in, linger and fade out.
+<br><sub>TypeScript &nbsp; / &nbsp; React Native Animated</sub>
+<br><br>
+<details>
+<summary><strong>How much code does a screen need?</strong></summary>
+<p><code>toastRef.current?.show("Saved")</code></p>
+<p>One call once the ref is wired up. The component runs the slide and fade together and starts the exit animation after two seconds by default.</p>
+<a href="https://github.com/dharundarsan/react-native-toast-master/blob/main/src/Toast.tsx">Open Toast.tsx →</a>
+</details>
+</td>
+</tr>
+</table><img src="./art/sign.png" width="26" alt=""> &nbsp; Computer vision
+In my sign language recognition project, I used PyTorch and the WLASL dataset to identify individual American Sign Language signs in short videos.
