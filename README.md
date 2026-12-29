@@ -1,11 +1,15 @@
-A programmer at a window overlooking the city at dusk
-Hi, I’m Dharun Darsan.
-I’m a software developer working on web and mobile apps. I spend most of my time in TypeScript and C#, usually somewhere between a React Native screen and the API behind it.
+![A programmer at a window overlooking the city at dusk](./window.png)
 
-I like following a button click all the way down to the database. In DevOrbit, the most interesting button turned out to be Sign in. What should happen to a week’s worth of practice saved in a guest session?
+## Hi, I’m Dharun Darsan.
 
-Email me &nbsp; / &nbsp; LinkedIn &nbsp; / &nbsp; HackerRank
-Things I’ve built
+I’m a software developer working on web and mobile apps. I spend most of my time in **TypeScript** and **C#**, usually somewhere between a React Native screen and the API behind it.
+
+I like following a button click all the way down to the database. In DevOrbit, the most interesting button turned out to be **Sign in**. What should happen to a week’s worth of practice saved in a guest session?
+
+[Email me](mailto:dharundarsan@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/dharun-darsan/) &nbsp; / &nbsp; [HackerRank](https://www.hackerrank.com/profile/dharundarsan)
+
+## Things I’ve built
+
 <table>
 <tr>
 <td align="center" valign="top" width="48"><img src="./art/orbit.png" width="38" alt=""></td>
@@ -47,5 +51,12 @@ Things I’ve built
 </details>
 </td>
 </tr>
-</table><img src="./art/sign.png" width="26" alt=""> &nbsp; Computer vision
-In my sign language recognition project, I used PyTorch and the WLASL dataset to identify individual American Sign Language signs in short videos.
+</table>
+
+### <img src="./art/sign.png" width="26" alt=""> &nbsp; Computer vision
+
+In [my sign language recognition project](https://github.com/dharundarsan/WLASL-Recognition-and-Translation), I used **PyTorch** and the **WLASL** dataset to identify individual American Sign Language signs in short videos.
+
+---
+
+<img src="./art/shuttle.png" width="24" alt=""> &nbsp; Away from the keyboard, I play badminton. &nbsp; [More repositories ↗](https://github.com/dharundarsan?tab=repositories)
